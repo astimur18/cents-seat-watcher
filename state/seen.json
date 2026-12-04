@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T13:24:43.095Z",
+  "updatedAt": "2026-12-04T14:42:44.287Z",
   "lastHeartbeatAt": "2026-12-03T22:51:33.489Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -31,8 +31,8 @@
           "lastSeatsOn": null
         },
         "CENT@HOME|Università degli studi di Padova|PADOVA|17/12/2026": {
-          "availability": "OPEN",
-          "seats": 60,
+          "availability": "FULL",
+          "seats": null,
           "lastSeats": 60,
           "lastSeatsOn": "2026-12-04"
         },
