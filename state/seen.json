@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T12:04:41.196Z",
+  "updatedAt": "2026-12-04T13:24:43.095Z",
   "lastHeartbeatAt": "2026-12-03T22:51:33.489Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -29,6 +29,12 @@
           "seats": null,
           "lastSeats": null,
           "lastSeatsOn": null
+        },
+        "CENT@HOME|Università degli studi di Padova|PADOVA|17/12/2026": {
+          "availability": "OPEN",
+          "seats": 60,
+          "lastSeats": 60,
+          "lastSeatsOn": "2026-12-04"
         },
         "CENT@HOME|Università Ca' Foscari Venezia|VENEZIA|17/12/2026": {
           "availability": "FULL",
