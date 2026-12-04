@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T17:43:39.736Z",
+  "updatedAt": "2026-12-04T18:42:35.062Z",
   "lastHeartbeatAt": "2026-12-03T22:51:33.489Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -56,8 +56,8 @@
         },
         "CENT@UNI|Politecnico di Torino|TASHKENT|12/01/2027": {
           "availability": "OPEN",
-          "seats": 39,
-          "lastSeats": 39,
+          "seats": 29,
+          "lastSeats": 29,
           "lastSeatsOn": "2026-12-04"
         }
       },
