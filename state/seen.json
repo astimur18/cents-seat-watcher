@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T12:33:12.129Z",
+  "updatedAt": "2026-12-09T14:29:53.106Z",
   "lastHeartbeatAt": "2026-12-08T17:37:32.650Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -13,14 +13,14 @@
           "lastSeatsOn": null
         },
         "CENT@UNI|Universita' degli studi di Messina|MESSINA|17/12/2026": {
-          "availability": "OPEN_LIMITED",
-          "seats": 1,
+          "availability": "FULL",
+          "seats": null,
           "lastSeats": 1,
           "lastSeatsOn": "2026-12-09"
         },
         "CENT@HOME|Sapienza Università di Roma|ROMA|17/12/2026": {
-          "availability": "OPEN",
-          "seats": 13,
+          "availability": "FULL",
+          "seats": null,
           "lastSeats": 13,
           "lastSeatsOn": "2026-12-09"
         },
