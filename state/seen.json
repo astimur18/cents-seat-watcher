@@ -1,44 +1,44 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-11T12:53:25.169Z",
+  "updatedAt": "2026-12-11T14:43:20.231Z",
   "lastHeartbeatAt": "2026-12-10T17:56:10.172Z",
   "consecutiveFailures": 0,
   "calendars": {
     "CEnT-S": {
       "rows": {
         "CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche|ROMA|17/12/2026": {
-          "availability": "FULL",
-          "seats": null,
+          "availability": "EXPIRED",
+          "seats": 0,
           "lastSeats": null,
           "lastSeatsOn": null
         },
         "CENT@UNI|Universita' degli studi di Messina|MESSINA|17/12/2026": {
-          "availability": "FULL",
-          "seats": null,
+          "availability": "EXPIRED",
+          "seats": 0,
           "lastSeats": 1,
           "lastSeatsOn": "2026-12-10"
         },
         "CENT@HOME|Sapienza Università di Roma|ROMA|17/12/2026": {
-          "availability": "FULL",
-          "seats": null,
+          "availability": "EXPIRED",
+          "seats": 0,
           "lastSeats": 13,
           "lastSeatsOn": "2026-12-09"
         },
         "CENT@HOME|Politecnico di Milano|MILANO|17/12/2026": {
-          "availability": "FULL",
-          "seats": null,
+          "availability": "EXPIRED",
+          "seats": 0,
           "lastSeats": null,
           "lastSeatsOn": null
         },
         "CENT@HOME|Università degli studi di Padova|PADOVA|17/12/2026": {
-          "availability": "FULL",
-          "seats": null,
+          "availability": "EXPIRED",
+          "seats": 0,
           "lastSeats": 60,
           "lastSeatsOn": "2026-12-04"
         },
         "CENT@HOME|Università Ca' Foscari Venezia|VENEZIA|17/12/2026": {
-          "availability": "FULL",
-          "seats": null,
+          "availability": "EXPIRED",
+          "seats": 0,
           "lastSeats": 127,
           "lastSeatsOn": "2026-12-01"
         },
