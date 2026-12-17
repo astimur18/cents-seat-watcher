@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-17T10:18:15.523Z",
+  "updatedAt": "2026-12-17T11:03:36.936Z",
   "lastHeartbeatAt": "2026-12-16T22:49:09.244Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -61,16 +61,16 @@
           "lastSeatsOn": "2026-12-14"
         },
         "CENT@UNI|Politecnico di Torino|TORINO|12/01/2027": {
-          "availability": "FULL",
-          "seats": null,
+          "availability": "OPEN_LIMITED",
+          "seats": 1,
           "lastSeats": 1,
-          "lastSeatsOn": "2026-12-01"
+          "lastSeatsOn": "2026-12-17"
         },
         "CENT@UNI|Politecnico di Torino|TASHKENT|12/01/2027": {
-          "availability": "FULL",
-          "seats": null,
-          "lastSeats": 11,
-          "lastSeatsOn": "2026-12-04"
+          "availability": "OPEN_LIMITED",
+          "seats": 1,
+          "lastSeats": 1,
+          "lastSeatsOn": "2026-12-17"
         }
       },
       "dates": [
