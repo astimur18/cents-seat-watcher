@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-18T07:43:06.292Z",
+  "updatedAt": "2026-12-18T08:33:52.520Z",
   "lastHeartbeatAt": "2026-12-17T23:19:01.840Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -17,6 +17,12 @@
           "seats": null,
           "lastSeats": 43,
           "lastSeatsOn": "2026-12-16"
+        },
+        "CENT@HOME|Università degli studi di Brescia|BRESCIA|12/01/2027": {
+          "availability": "FULL",
+          "seats": null,
+          "lastSeats": null,
+          "lastSeatsOn": null
         },
         "CENT@UNI|Universita' Degli Studi di Trieste|TRIESTE|12/01/2027": {
           "availability": "FULL",
