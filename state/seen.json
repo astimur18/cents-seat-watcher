@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T09:26:28.987Z",
+  "updatedAt": "2026-12-22T10:20:58.355Z",
   "lastHeartbeatAt": "2026-12-22T00:25:54.990Z",
   "consecutiveFailures": 0,
   "calendars": {
@@ -13,7 +13,7 @@
           "lastSeatsOn": null
         },
         "CENT@HOME|Politecnico di Milano|MILANO|12/01/2027": {
-          "availability": "FULL",
+          "availability": "NOT_OPEN",
           "seats": null,
           "lastSeats": 43,
           "lastSeatsOn": "2026-12-16"
