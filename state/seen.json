@@ -1,11 +1,17 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-23T12:59:05.780Z",
+  "updatedAt": "2026-12-23T14:00:22.009Z",
   "lastHeartbeatAt": "2026-12-23T00:56:05.723Z",
   "consecutiveFailures": 0,
   "calendars": {
     "CEnT-S": {
       "rows": {
+        "CENT@HOME|Università degli studi della Campania|CASERTA|12/01/2027": {
+          "availability": "FULL",
+          "seats": null,
+          "lastSeats": null,
+          "lastSeatsOn": null
+        },
         "CENT@HOME|Sapienza Università di Roma|ROMA|12/01/2027": {
           "availability": "FULL",
           "seats": null,
